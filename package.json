@@ -6,7 +6,7 @@
     "build": "node bin/build-cv.js"
   },
   "dependencies": {
-    "marked": "^12.0.0",
     "puppeteer": "^25.19.0"
+    "marked": "^18.0.0"
   }
 }
