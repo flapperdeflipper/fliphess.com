@@ -51,17 +51,17 @@ Ik zoek een omgeving waar werken in de avonduren en weekenden de uitzondering is
 ## Waar ben ik goed in
 
 - Ik heb brede ervaring met het bouwen en beheren van webservices en infrastructuur op AWS,
-  waarbij ik alle managed services inricht met Terraform,
+  waarbij ik alle managed services inricht met Terraform / OpenTofu,
   CloudFormation of andere infrastructure-as-code tool.
 
 - Ik heb diepgaande kennis van Linux, Unix en andere POSIX-besturingssystemen,
   van de Linux netwerk stack en van het tunen van en optimaliseren van de kernel en het systeem voor snelheid en veiligheid.
 
 - Ik heb gewerkt met AWS, GCP en Azure, OpenStack, DigitalOcean, Hetzner
-  en veel andere soorten cloud en hosting, vaak beheerd met Terraform,
+  en veel andere soorten cloud en hosting, vaak beheerd met Terraform / OpenTofu,
   CloudFormation en/of Ansible/Puppet/Chef/pyinfra/etc.
 
-- Ik werk graag met Kubernetes, ArgoCD, Helm en Terraform en ik heb veel gewerkt met GitLab, GitHub,
+- Ik werk graag met Kubernetes, ArgoCD, Helm en Terraform / OpenTofu en ik heb veel gewerkt met GitLab, GitHub,
   Cloudflare, Datadog, Prometheus, Grafana Loki en veel zelfgehoste en managed diensten zoals Solr, Redis/Valkey en PostgreSQL.
 
 - Ik heb zowel cloud- als data-center ervaring en ben een ervaren architect voor het inrichten
@@ -83,7 +83,7 @@ Ik zoek een omgeving waar werken in de avonduren en weekenden de uitzondering is
 | Locatie     | Amsterdam |
 | Functie     | Senior platform engineer, teamlead securityteam |
 | Periode     | november 2021 - heden |
-| Samenvatting| `AWS`, `Terraform`, `Kubernetes`, `IaC`, `Cloud Native`, `Gitlab`, `Postgres`, `Python` |
+| Samenvatting| `AWS`, `Terraform / OpenTofu`, `Kubernetes`, `IaC`, `Cloud Native`, `Gitlab`, `Postgres`, `Python` |
 
 | &nbsp;      | &nbsp; |
 | ----------  | ------ |

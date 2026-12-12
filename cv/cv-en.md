@@ -52,17 +52,17 @@ work is an exception, not the rule.
 ## What am I good at
 
 - I have a broad experience in maintaining and building web services and platforms on AWS
-  using many of the AWS managed services using Terraform, CloudFormation or
+  using many of the AWS managed services using Terraform / OpenTofu, CloudFormation or
   other infrastructure as code tooling.
 
 - I have a very deep understanding of Linux, Unix and other POSIX operating systems,
   Linux networking and kernel and system performance tuning.
 
 - I have worked with AWS, GCP and Azure, OpenStack, DigitalOcean, Hetzner
-  and many other flavours of cloud and hosting, often managed using Terraform,
+  and many other flavours of cloud and hosting, often managed using Terraform / OpenTofu,
   CloudFormation and or Ansible/Puppet/Chef/pyinfra/etc.
 
-- I enjoy working on Kubernetes with Helm, Terraform, ArgoCD and I have intensively used GitLab, GitHub,
+- I enjoy working on Kubernetes with Helm, Terraform / OpenTofu, ArgoCD and I have intensively used GitLab, GitHub,
   Cloudflare, Datadog, Prometheus, Grafana Loki and many self hosted services like Solr, Redis/Valkey and PostgreSQL.
 
 - I have both cloud and datacenter experience and I am very comfortable configuring large scale platforms
@@ -84,7 +84,7 @@ work is an exception, not the rule.
 | Location   | Amsterdam |
 | Job Title  | Senior platform engineer, security team lead |
 | Timeframe  | November 2021 - Now |
-| Summary    | `AWS`, `Terraform`, `Kubernetes`, `IaC`, `Cloud Native`, `Gitlab`, `Postgres`, `Python` |
+| Summary    | `AWS`, `Terraform / OpenTofu`, `Kubernetes`, `IaC`, `Cloud Native`, `Gitlab`, `Postgres`, `Python` |
 
 | &nbsp;     | &nbsp; |
 | ---------- | ------ |
